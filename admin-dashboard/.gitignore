@@ -29,6 +29,7 @@ admin-dashboard/build/
 admin-dashboard/.env
 admin-dashboard/.env.*
 
+
 # --- Logs ---
 *.log
 logs/
