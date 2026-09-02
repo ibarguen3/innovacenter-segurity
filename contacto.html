@@ -12,3 +12,109 @@
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
+    <div id="header-placeholder"></div>
+
+<section class="page-hero">
+  <div class="wrap">
+    <span class="crumb">INICIO / CONTACTO</span>
+    <h1>Pide tu cotización</h1>
+    <p>Por formulario, WhatsApp o llamada — como prefieras. Te respondemos en menos de 1 hora hábil.</p>
+  </div>
+</section>
+
+
+  <section class="section-light">
+  <div class="wrap contact-layout">
+
+    <!-- Formulario -->
+    <form class="quote-form" id="quoteForm">
+      <h3>Cuéntanos qué necesitas</h3>
+      <div class="sub">Todos los campos con * son obligatorios.</div>
+
+      <div class="field">
+        <label>Nombre completo *</label>
+        <input type="text" name="nombre" placeholder="Tu nombre" required>
+      </div>
+      <div class="field">
+        <label>Teléfono / WhatsApp *</label>
+        <input type="tel" name="telefono" placeholder="300 000 0000" required>
+      </div>
+      <div class="field full">
+        <label>Correo (opcional)</label>
+        <input type="email" name="correo" placeholder="tucorreo@ejemplo.com">
+      </div>
+      <div class="field full">
+        <label>¿Qué necesitas? *</label>
+        <select name="servicio" required>
+          <option value="">Selecciona una opción</option>
+          <option>Cámaras de seguridad IP y CCTV</option>
+          <option>Alarma monitoreada 24/7</option>
+          <option>Control de acceso / chapa digital</option>
+          <option>Cerca eléctrica / concertina</option>
+          <option>Portón eléctrico o automatizado</option>
+          <option>Mantenimiento preventivo</option>
+          <option>Paquete Casa Segura</option>
+          <option>Paquete Tiendas y Oficinas</option>
+          <option>Conjuntos y Empresas (próximamente)</option>
+          <option>Otro / asesoría general</option>
+        </select>
+      </div>
+      <div class="field full">
+        <label>Cuéntanos tu caso (opcional)</label>
+        <textarea name="mensaje" placeholder="Ej: tengo una casa de 2 pisos y quiero cubrir la entrada y el patio..."></textarea>
+      </div>
+
+      <div class="submit-row">
+        <button type="submit" class="btn btn-amber">Enviar solicitud</button>
+        <span id="formFeedback"></span>
+      </div>
+      <div class="form-note">O escríbenos directo por <a href="https://wa.me/5730042368255" style="color:var(--whatsapp); font-weight:700;">WhatsApp</a> o llama al <a href="tel:+5730042368255" style="color:#fff; font-weight:700;">300 423 68255</a>.</div>
+    </form>
+
+    <!-- Info + mapa -->
+    <div>
+      <div class="contact-info-list">
+        <div class="ci-item">
+          <div class="ci-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+          <div>
+            <h4>Teléfono / WhatsApp</h4>
+            <a href="tel:+5730042368255">300 423 68255</a>
+            <a href="https://wa.me/5730042368255">Escribir por WhatsApp</a>
+          </div>
+        </div>
+        <div class="ci-item">
+          <div class="ci-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"/><path d="M22 6l-10 7L2 6"/></svg></div>
+          <div>
+            <h4>Correo</h4>
+            <a href="mailto:contacto@innovacentersegurity.com"></a>
+          </div>
+        </div>
+        <div class="ci-item">
+          <div class="ci-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div>
+            <h4>Dirección</h4>
+            <p>Cra. 00 # 00-00, Cali, Valle del Cauca</p>
+          </div>
+        </div>
+        <div class="ci-item">
+          <div class="ci-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+          <div>
+            <h4>Horario</h4>
+            <p>Lun – Vie: 7:00 a.m. – 7:00 p.m.<br>Sáb: 8:00 a.m. – 2:00 p.m.<br>Emergencias: 24/7</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="map-frame">
+        <iframe
+          <iframe
+  src="https://www.google.com/maps?q=Centro%20de%20Risaralda%2C%20Colombia&output=embed"
+              allowfullscreen
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Mapa del centro de Risaralda, Colombia"></iframe>></iframe>
+      </div>
+    </div>
+
+  </div>
+</section>
