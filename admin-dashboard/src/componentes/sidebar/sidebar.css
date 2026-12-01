@@ -1,0 +1,76 @@
+
+/*contenedor de la barra lateral*/
+.sidebar{
+    width:250px;
+    min-height:100vh;
+    background-color:#172317;
+    color:white;
+
+    display:flex;
+    flex-direction:column;
+
+    padding 20px 15px;
+    box-sizing:border-box;
+
+    transition: all 0.3s ease;
+
+}
+
+.sidebar-header h2{
+    font-size:19px;
+    white-space:nowrap;
+}
+
+.toggle-button{
+    background-color:transparent;
+    border:none;
+    cursor:pointer;
+    color:white;
+    
+}
+
+/* navegacion*/
+.sidebar-nav{
+    display:flex;
+    flex-direction:column;
+    gap: 12px;
+
+    padding:  12px;
+    border-radius: 8px;
+
+    color:#c5cfc5;
+    text-decoration:none;
+
+    transition: all 0.2s ease;
+}
+
+/* pagina activa */
+.sidebar-nav a.active{
+    background-color:#fd8f44;
+    color:white;
+}
+
+/* iconos */
+.sidebar-nav svg{
+    width :20px;
+    height:20px;
+    flex-shrink:0;
+}
+
+/* Sidebar contraído */
+.sidebar.collapsed {
+  width: 75px;
+}
+
+.sidebar.collapsed .sidebar-header h2,
+.sidebar.collapsed .sidebar-nav span {
+  display: none;
+}
+
+.sidebar.collapsed .sidebar-nav a {
+  justify-content: center;
+}
+
+
+
+
