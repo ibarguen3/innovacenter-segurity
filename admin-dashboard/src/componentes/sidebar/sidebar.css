@@ -3,7 +3,12 @@
 .sidebar{
     width:250px;
     min-height:100vh;
-    background-color:#172317;
+    background: linear-gradient(
+        180deg,
+        #06141B 100%,
+        #11212D 60%,
+        #253745 0%
+    );
     color:white;
 
     display:flex;
