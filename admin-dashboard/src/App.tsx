@@ -1,27 +1,24 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import DashboardLayout from "./layouts/DashboardLayout";
-import Clientes from "./paginas/clientes";
-import Cotizaciones from "./paginas/cotizaciones";
-import Inicio from "./paginas/inicio";
-import Tareas from "./paginas/tareas";
-import Cuenta from "./paginas/cuenta";
-import Reportes from "./paginas/reportes";
+import Sidebar from "./components/Sidebar";
 
-function App() {
+const Pagina = ({ titulo }) => <h1>{titulo}</h1>;
+
+export default function App() {
   return (
     <BrowserRouter>
-      <Routes>
-        <Route path="/" element={<DashboardLayout />}>
-          <Route index element={<Inicio />} />
-          <Route path="clientes" element={<Clientes />} />
-          <Route path="cotizaciones" element={<Cotizaciones />} />
-          <Route path="tareas" element={<Tareas />} />
-          <Route path="cuenta" element={<Cuenta />} />
-          <Route path="reportes" element={<Reportes />} />
-        </Route>
-      </Routes>
+      <div style={{ display: "flex" }}>
+        <Sidebar />
+        <main style={{ flex: 1, padding: 28 }}>
+          <Routes>
+            <Route path="/" element={<Pagina titulo="Inicio" />} />
+            <Route path="/clientes" element={<Pagina titulo="Clientes" />} />
+            <Route path="/cotizaciones" element={<Pagina titulo="Cotizaciones" />} />
+            <Route path="/tareas" element={<Pagina titulo="Tareas" />} />
+            <Route path="/reportes" element={<Pagina titulo="Reportes" />} />
+            <Route path="/cuenta" element={<Pagina titulo="Cuenta" />} />
+          </Routes>
+        </main>
+      </div>
     </BrowserRouter>
   );
 }
-
-export default App

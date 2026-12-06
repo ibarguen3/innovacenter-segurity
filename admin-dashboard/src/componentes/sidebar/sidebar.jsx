@@ -1,18 +1,18 @@
 import { useState } from "react";
 import { NavLink } from "react-router-dom";
-import {
-  BarChart3,
-  CheckSquare,
-  ChevronLeft,
-  FileText,
-  Home,
-  Menu,
-  User,
-  CircleUserRound,
-} from "lucide-react";
+import { BarChart3, CheckSquare, ChevronLeft, FileText, Home, Menu, User, CircleUserRound } from "lucide-react";
 import "./sidebar.css";
 
-function Sidebar() {
+const LINKS = [
+  { to: "/",              label: "Inicio",       icon: Home, end: true },
+  { to: "/clientes",      label: "Clientes",     icon: User },
+  { to: "/cotizaciones",  label: "Cotizaciones", icon: FileText },
+  { to: "/tareas",        label: "Tareas",       icon: CheckSquare },
+  { to: "/reportes",      label: "Reportes",     icon: BarChart3 },
+  { to: "/cuenta",        label: "Cuenta",       icon: CircleUserRound },
+];
+
+export default function Sidebar() {
   const [collapsed, setCollapsed] = useState(false);
 
   return (
@@ -21,42 +21,22 @@ function Sidebar() {
         <h2>Innovacenter</h2>
         <button
           type="button"
-          onClick={() => setCollapsed(!collapsed)}
           className="toggle-button"
-          aria-label={collapsed ? "Expand sidebar" : "Collapse sidebar"}
+          onClick={() => setCollapsed(!collapsed)}
+          aria-label={collapsed ? "Expandir menú" : "Colapsar menú"}
         >
-          {collapsed ? <Menu /> : <ChevronLeft />}
+          {collapsed ? <Menu size={20} /> : <ChevronLeft size={20} />}
         </button>
       </div>
 
       <nav className="sidebar-nav">
-        <NavLink to="/">
-          <Home />
-          <span>Inicio</span>
-        </NavLink>
-        <NavLink to="/clientes">
-          <User />
-          <span>Clientes</span>
-        </NavLink>
-        <NavLink to="/cotizaciones">
-          <FileText />
-          <span>Cotizaciones</span>
-        </NavLink>
-        <NavLink to="/tareas">
-          <CheckSquare />
-          <span>Tareas</span>
-        </NavLink>
-        <NavLink to="/reportes">
-          <BarChart3 />
-          <span>Reportes</span>
-        </NavLink>
-        <NavLink to="/cuenta">
-          <CircleUserRound />
-          <span>Cuenta</span>
-        </NavLink>
+        {LINKS.map(({ to, label, icon: Icon, end }) => (
+          <NavLink key={to} to={to} end={end} title={collapsed ? label : undefined}>
+            <Icon size={20} />
+            <span>{label}</span>
+          </NavLink>
+        ))}
       </nav>
     </aside>
   );
 }
-
-export default Sidebar;
