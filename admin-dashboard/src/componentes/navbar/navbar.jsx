@@ -1,11 +1,13 @@
-import { useState } from "react";
-import { NavLink } from "react-router-dom";
+import "./navbar.css";
 
 function Navbar() {
-
   return (
     <div className="navbar">
-        <input type="search" placeholder="Buscar..." className="search-input" />
+       <h1 className="navbar-title">Bienvenido</h1>
+       <input type="search" placeholder="Buscar..." className="search-input " />
+      
+       <img src="/" alt="User Avatar"
+        />
     
     </div>
   );

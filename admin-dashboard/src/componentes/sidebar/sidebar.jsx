@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { NavLink } from "react-router-dom";
-import { BarChart3, CheckSquare, ChevronLeft, FileText, Home, Menu, User, CircleUserRound } from "lucide-react";
+import { BarChart3, CheckSquare, ChevronLeft, FileText, Home, Menu, User, CircleUserRound, SlidersHorizontal } from "lucide-react";
 import "./sidebar.css";
 
 const LINKS = [
@@ -10,6 +10,7 @@ const LINKS = [
   { to: "/tareas",        label: "Tareas",       icon: CheckSquare },
   { to: "/reportes",      label: "Reportes",     icon: BarChart3 },
   { to: "/cuenta",        label: "Cuenta",       icon: CircleUserRound },
+  { to: "/configuracion", label: "Configuración", icon: SlidersHorizontal },
 ];
 
 export default function Sidebar() {
