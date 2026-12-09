@@ -11,6 +11,7 @@ const LINKS = [
   { to: "/reportes",      label: "Reportes",     icon: BarChart3 },
   { to: "/cuenta",        label: "Cuenta",       icon: CircleUserRound },
   { to: "/configuracion", label: "Configuración", icon: SlidersHorizontal },
+  {to : "/notificaciones", label: "Notificaciones", icon: CircleUserRound}
 ];
 
 export default function Sidebar() {
@@ -26,14 +27,14 @@ export default function Sidebar() {
           onClick={() => setCollapsed(!collapsed)}
           aria-label={collapsed ? "Expandir menú" : "Colapsar menú"}
         >
-          {collapsed ? <Menu size={20} /> : <ChevronLeft size={20} />}
+          {collapsed ? <Menu size={21} /> : <ChevronLeft size={21} />}
         </button>
       </div>
 
       <nav className="sidebar-nav">
         {LINKS.map(({ to, label, icon: Icon, end }) => (
           <NavLink key={to} to={to} end={end} title={collapsed ? label : undefined}>
-            <Icon size={20} />
+            <Icon size={21} />
             <span>{label}</span>
           </NavLink>
         ))}
