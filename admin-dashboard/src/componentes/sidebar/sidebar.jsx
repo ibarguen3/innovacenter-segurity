@@ -11,7 +11,6 @@ const LINKS = [
   { to: "/reportes",      label: "Reportes",     icon: BarChart3 },
   { to: "/cuenta",        label: "Cuenta",       icon: CircleUserRound },
   { to: "/configuracion", label: "Configuración", icon: SlidersHorizontal },
-  {to : "/notificaciones", label: "Notificaciones", icon: CircleUserRound}
 ];
 
 export default function Sidebar() {

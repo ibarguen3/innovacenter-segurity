@@ -1,5 +1,5 @@
 import "./navbar.css";
-import { Bell } from "lucide-react";
+import Notificaciones from "./notificaciones";
 
 function Navbar() {
   return (
@@ -16,14 +16,7 @@ function Navbar() {
       />
 
       <div className="navbar-actions">
-
-        <button className="notification-btn">
-          <Bell size={23} />
-
-          <span className="notification-badge">
-            3
-          </span>
-        </button>
+        <Notificaciones />
 
         <img
           src="/avatar.png"
