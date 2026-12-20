@@ -1,4 +1,7 @@
 {
+  "scripts": {
+    "dev": "npm --prefix admin-dashboard run dev"
+  },
   "dependencies": {
     "react-router-dom": "^7.18.7"
   }

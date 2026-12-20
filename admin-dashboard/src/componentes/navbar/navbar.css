@@ -1,3 +1,4 @@
+/* Barra superior */
 .navbar {
     display: flex;
     align-items: center;
@@ -32,6 +33,7 @@
     margin-left: auto;
 }
 
+/* Notificaciones */
 .notification-btn {
     position: relative;
     display: grid;
@@ -174,9 +176,110 @@
     text-align: center;
 }
 
+/* Avatar */
 .user-avatar {
     width: 40px;
     height: 40px;
     border-radius: 50%;
     object-fit: cover;
+}
+
+/* Tarjetas KPI */
+.kpi-cards {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    width: 100%;
+    padding: 24px;
+    box-sizing: border-box;
+}
+
+.kpi-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 10px;
+    min-width: 0;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.kpi-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.1);
+}
+
+.kpi-card__icon {
+    width: 44px;
+    height: 44px;
+    padding: 10px;
+    color: #0e7490;
+    background: #ecfeff;
+    border-radius: 12px;
+}
+
+.kpi-card__title {
+    margin: 4px 0 0;
+    color: #64748b;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+.kpi-card__value {
+    margin: 0;
+    color: #0f172a;
+    font-size: clamp(24px, 2vw, 30px);
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.kpi-card__change {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin: 0;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.kpi-card__change--up {
+    color: #15803d;
+}
+
+.kpi-card__change--down {
+    color: #b91c1c;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .kpi-card {
+        transition: none;
+    }
+
+    .kpi-card:hover {
+        transform: none;
+    }
+}
+
+/* Ajustes responsive de KPI */
+@media (max-width: 1024px) {
+    .kpi-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .kpi-cards {
+        grid-template-columns: 1fr;
+        padding: 16px;
+    }
+
+    .kpi-card {
+        padding: 18px;
+    }
 }
